@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Application Form</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container{
+            width: 700px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1{
+            text-align: center;
+            color: navy;
+        }
+
+        hr{
+            margin-bottom: 20px;
+        }
+
+        label{
+            font-weight: bold;
+        }
+
+        input, select, textarea{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .gender input{
+            width: auto;
+        }
+
+        .btn{
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover{
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>COLLEGE APPLICATION FORM</h1>
+    <hr>
+
+    <form>
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter Full Name">
+
+        <label>Father's Name</label>
+        <input type="text" placeholder="Enter Father's Name">
+
+        <label>Mother's Name</label>
+        <input type="text" placeholder="Enter Mother's Name">
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter Email">
+
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="Enter Mobile Number">
+
+        <label>Gender</label>
+        <div class="gender">
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+        </div>
+
+        <label>Address</label>
+        <textarea rows="4"></textarea>
+
+        <label>City</label>
+        <input type="text">
+
+        <label>State</label>
+        <input type="text">
+
+        <label>Pincode</label>
+        <input type="text">
+
+        <label>Course Applied For</label>
+        <select>
+            <option>Select Course</option>
+            <option>B.Sc Computer Science</option>
+            <option>BCA</option>
+            <option>B.Com</option>
+            <option>BA English</option>
+            <option>B.Tech IT</option>
+        </select>
+
+        <label>12th Percentage</label>
+        <input type="number" placeholder="Enter Percentage">
+
+        <label>Upload Marksheet</label>
+        <input type="file">
+
+        <button type="submit" class="btn">
+            Submit Application
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
